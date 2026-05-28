@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>İyi ki Doğdun ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#050505;
+color:white;
+overflow-x:hidden;
+}
+
+/* BACKGROUND */
+.bg{
+position:fixed;
+inset:0;
+background:
+radial-gradient(circle at top right, rgba(255,0,60,0.18), transparent 30%),
+radial-gradient(circle at bottom left, rgba(255,0,60,0.12), transparent 35%),
+#050505;
+z-index:-5;
+}
+
+.stars{
+position:fixed;
+inset:0;
+background:url('https://www.transparenttextures.com/patterns/stardust.png');
+opacity:0.18;
+z-index:-4;
+animation:starsMove 50s linear infinite;
+}
+
+@keyframes starsMove{
+from{transform:translateY(0);}
+to{transform:translateY(-1000px);}
+}
+
+.noise{
+position:fixed;
+inset:0;
+opacity:0.04;
+background-image:url('https://grainy-gradients.vercel.app/noise.svg');
+z-index:-3;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:70px;
+line-height:1.1;
+text-shadow:0 0 30px rgba(255,0,60,0.5);
+min-height:150px;
+}
+
+.hero p{
+margin-top:25px;
+color:#ccc;
+}
+
+/* CARDS */
+.section{
+padding:120px 20px;
+max-width:1100px;
+margin:auto;
+}
+
+.title{
+font-size:50px;
+color:#ff003c;
+margin-bottom:40px;
+text-align:center;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:rgba(255,255,255,0.04);
+padding:30px;
+border-radius:25px;
+border:1px solid rgba(255,255,255,0.08);
+cursor:pointer;
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+border-color:#ff003c;
+}
+
+.hidden{
+opacity:0;
+filter:blur(10px);
+transition:1s;
+margin-top:15px;
+line-height:1.6;
+}
+
+.card.active .hidden{
+opacity:1;
+filter:blur(0);
+}
+
+/* SPOTIFY */
+.spotify{
+margin-top:80px;
+display:flex;
+gap:25px;
+align-items:center;
+background:rgba(255,255,255,0.04);
+padding:25px;
+border-radius:25px;
+flex-wrap:wrap;
+}
+
+.album{
+width:220px;
+height:220px;
+border-radius:20px;
+background:url('foto1.jpg') center/cover;
+}
+
+.spotify-info{
+flex:1;
+min-width:250px;
+}
+
+.play{
+display:inline-block;
+margin-top:10px;
+padding:12px 30px;
+background:#ff003c;
+color:white;
+border-radius:30px;
+text-decoration:none;
+}
+
+/* GALLERY */
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:15px;
+margin-top:40px;
+}
+
+.gallery img{
+width:100%;
+height:280px;
+object-fit:cover;
+border-radius:20px;
+}
+
+/* FINAL */
+.final{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+}
+
+#since{
+margin-top:20px;
+font-size:26px;
+color:#ff4d6d;
+line-height:1.8;
+text-align:center;
+transition:0.4s;
+}
+
+/* MILSTONE ANIMATION */
+.milestone{
+animation:pop 1s ease;
+color:#ff003c;
+text-shadow:0 0 25px #ff003c;
+}
+
+@keyframes pop{
+0%{transform:scale(1);}
+50%{transform:scale(1.2);}
+100%{transform:scale(1);}
+}
+
+/* HEART */
+.heart{
+position:fixed;
+color:#ff003c;
+animation:float 6s linear infinite;
+pointer-events:none;
+}
+
+@keyframes float{
+from{transform:translateY(100vh);opacity:0;}
+to{transform:translateY(-120vh);opacity:1;}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="bg"></div>
+<div class="stars"></div>
+<div class="noise"></div>
+
+<!-- HERO -->
+<section class="hero">
+
+<h1 id="typewriter"></h1>
+<p>Bu sadece bir site değil… bir hikaye.</p>
+
+</section>
+
+<!-- CARDS -->
+<section class="section">
+
+<div class="title">Sana Dair</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>❤️</h3>
+<div class="hidden">Bazen seni düşünmek bile yeter.</div>
+</div>
+
+<div class="card">
+<h3>🌙</h3>
+<div class="hidden">Geceler seninle daha güzel.</div>
+</div>
+
+<div class="card">
+<h3>✨</h3>
+<div class="hidden">İyi ki varsın.</div>
+</div>
+
+</div>
+
+<!-- SPOTIFY -->
+<div class="spotify">
+
+<div class="album"></div>
+
+<div class="spotify-info">
+<h2>Bizim Şarkımız 🎵</h2>
+<p>Her dinlediğimde seni hatırlıyorum.</p>
+<a class="play" href="#">Aç</a>
+</div>
+
+</div>
+
+</section>
+
+<!-- GALLERY -->
+<section class="section">
+
+<div class="title">Anılar</div>
+
+<div class="gallery">
+<img src="foto1.jpg">
+<img src="foto2.jpg">
+<img src="foto3.jpg">
+<img src="foto4.jpg">
+</div>
+
+</section>
+
+<!-- FINAL -->
+<section class="final">
+
+<div id="since"></div>
+
+<p style="margin-top:25px;color:#ccc;max-width:500px;">
+Ve her saniye seni biraz daha çok seviyorum ❤️
+</p>
+
+</section>
+
+<script>
+
+/* TYPEWRITER */
+const text = "Hayatımdaki en güzel tesadüfe, hoş geldin.";
+let i = 0;
+
+function type(){
+if(i < text.length){
+document.getElementById("typewriter").innerHTML += text[i];
+i++;
+setTimeout(type,70);
+}
+}
+type();
+
+/* CARDS */
+document.querySelectorAll(".card").forEach(c=>{
+c.addEventListener("click",()=>{
+c.classList.toggle("active");
+});
+});
+
+/* HEARTS */
+setInterval(()=>{
+const h = document.createElement("div");
+h.className="heart";
+h.innerHTML="❤";
+h.style.left=Math.random()*100+"vw";
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),8000);
+},400);
+
+/* SINCE TIMER */
+const start = new Date("2022-03-18T00:00:00");
+
+function update(){
+
+const now = new Date();
+let diff = now - start;
+
+let days = Math.floor(diff/(1000*60*60*24));
+let hours = Math.floor((diff/(1000*60*60))%24);
+let mins = Math.floor((diff/(1000*60))%60);
+let secs = Math.floor((diff/1000)%60);
+
+let text =
+`💞 Tanıştığımızdan beri<br>
+<b style="font-size:40px;color:#ff003c">
+${days}g ${hours}s ${mins}dk ${secs}sn
+</b>`;
+
+const el = document.getElementById("since");
+el.innerHTML = text;
+
+/* MILESTONE EFFECT */
+if(days === 100 || days === 500 || days === 1000){
+el.classList.add("milestone");
+setTimeout(()=>el.classList.remove("milestone"),2000);
+}
+
+}
+
+setInterval(update,1000);
+update();
+
+</script>
+
+</body>
+</html>
